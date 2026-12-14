@@ -1,10 +1,10 @@
-# 🎓 E-Portfolio Élève-Ingénieur ENSEEIHT (Télécommunications & Réseaux)
+# E-Portfolio Élève-Ingénieur ENSEEIHT (Télécommunications & Réseaux)
 
 Ce projet est un site web **e-portfolio professionnel et académique** développé avec **React**, **TypeScript**, **Vite** et **Tailwind CSS**. Il est spécialement calibré pour un élève-ingénieur en 2ème année à l'**ENSEEIHT - Toulouse INP** (filière Informatique & Télécommunications / Sciences du Numérique).
 
 ---
 
-## 🚀 Fonctionnalités & Structure
+## Fonctionnalités & Structure
 
 - **En-tête & Navigation intelligente** : Liens d'ancrage avec détection automatique de la section active lors du défilement, bascule fluide Mode Sombre / Mode Clair (Dark/Light mode avec mémorisation `localStorage`), bouton d'accès rapide au CV.
 - **Hero Section (Ingénierie)** : Présentation synthétique avec badges officiels, badge d'alerte recruteurs pour la recherche de stage 2A, terminal interactif d'ingénieur stylisé et liens rapides (GitHub, LinkedIn, Email).
@@ -17,7 +17,7 @@ Ce projet est un site web **e-portfolio professionnel et académique** développ
 
 ---
 
-## 🛠️ Stack Technique
+## Stack Technique
 
 - **Framework** : [React 19](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/)
 - **Build Tool** : [Vite](https://vitejs.dev/) (démarrage instantané et build de production optimisé)
@@ -27,7 +27,7 @@ Ce projet est un site web **e-portfolio professionnel et académique** développ
 
 ---
 
-## 🧑‍💻 Personnaliser vos Informations
+## Personnaliser vos Informations
 
 Toutes les données du portfolio sont centralisées dans un seul fichier facile à éditer :
 
@@ -49,7 +49,7 @@ Vous pouvez y modifier en quelques minutes :
 
 ---
 
-## 💻 Commandes Disponibles
+## Commandes Disponibles
 
 Dans le dossier du projet :
 
@@ -66,7 +66,7 @@ npm run preview
 
 ---
 
-## 🌐 Déploiement Gratuit (ex: GitHub Pages)
+## Déploiement Gratuit (ex: GitHub Pages)
 
 Le site est entièrement statique une fois compilé (`dist/`). Vous pouvez l'héberger gratuitement sur **GitHub Pages**, **Vercel** ou **Netlify**.
 
